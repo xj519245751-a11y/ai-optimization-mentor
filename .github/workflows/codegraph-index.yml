@@ -23,6 +23,9 @@ jobs:
         with:
           node-version: "22"
 
+      - name: Test benchmark comparator
+        run: node scripts/test-compare-benchmark.mjs
+
       - name: Install CodeGraph CLI
         run: npm install --global @colbymchenry/codegraph@latest
 
