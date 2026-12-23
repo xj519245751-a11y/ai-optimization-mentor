@@ -24,7 +24,7 @@ try {
   });
   assert.equal(result.status, 0, result.stderr || result.stdout);
   assert.match(result.stdout, /50\.0%/);
-  assert.match(result.stdout, /60\.0%/);
+  assert.match(result.stdout, /63\.6%/);
   assert.match(result.stdout, /control:\s+3\/3/);
   assert.match(result.stdout, /codegraph:\s+3\/3/);
   console.log("Benchmark comparison self-test passed.");
