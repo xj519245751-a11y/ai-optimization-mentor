@@ -1,0 +1,33 @@
+name: CodeGraph index validation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    env:
+      DO_NOT_TRACK: "1"
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install CodeGraph CLI
+        run: npm install --global @colbymchenry/codegraph@latest
+
+      - name: Build local code graph
+        run: codegraph init --yes
+
+      - name: Verify index status
+        run: codegraph status
