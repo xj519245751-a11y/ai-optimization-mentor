@@ -17,3 +17,6 @@
 - 不提交 API Key、访问令牌、.env、私有代码、用户数据或本地 .codegraph 数据库。
 - 不在公开 issue、日志或 benchmark 文件中暴露敏感路径和数据。
 - 除非任务明确要求，不要更改上游 CodeGraph 项目的行为或许可证。
+
+## V2 准确性审核
+重要任务分派和项目变更先遵循 [准确性审核协议](docs/ACCURACY-GATE-V2.md)。结构化回归测试：`node scripts/test-accuracy-gate.mjs`。该检查不等同于自然语言准确率实测，也不自动更新聊天插件。
