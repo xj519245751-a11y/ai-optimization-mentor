@@ -93,3 +93,6 @@ CodeGraph 上游：<https://github.com/colbymchenry/codegraph>（MIT License）�
 ---
 
 **项目状态**：初始化完成；等待在实际开发机安装 CodeGraph，并选择一个真实代码仓库建立首个图谱和基线实验。
+
+## V2 准确性审核
+重要任务分派和项目变更先遵循 [准确性审核协议](docs/ACCURACY-GATE-V2.md)。结构化回归测试：`node scripts/test-accuracy-gate.mjs`。该检查不等同于自然语言准确率实测，也不自动更新聊天插件。
